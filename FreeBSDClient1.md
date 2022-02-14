@@ -1,3 +1,27 @@
+Configure CLIENT1
+
+The final step in configuring the base lab is to set up CLIENT1 and test access to the resources that were previously installed on APP1 and DC1.
+
+The CLIENT1 machine will provide the following services:
+
+● Access to resources on the Busnet subnet
+
+The configuration of CLIENT1 will consist of the following steps:
+
+● Install the operating system
+
+● Configure TCP/IP properties
+
+● Install a GUI
+
+● Test web server access
+
+● Test Samba share access
+
+Install the Operating System on CLIENT1
+
+The first step in configuring CLIENT1 is to install FreeBSD 11 on the machine.
+
 Installing FreeBSD 11 on ​CLIENT1
 
 1\. Start the installation of FreeBSD 11 using an installation disk or the .iso file
