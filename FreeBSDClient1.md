@@ -1,6 +1,6 @@
 Configure CLIENT1
 
-The final step in configuring the base lab is to set up CLIENT1 and test access to the resources that were previously installed on APP1 and DC1.
+The final steps in configuring the base lab is to set up CLIENT1 and test access to the previously installed resources on APP1 and DC1.
 
 The CLIENT1 machine will provide the following services:
 
