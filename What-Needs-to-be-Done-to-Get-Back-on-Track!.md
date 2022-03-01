@@ -1,0 +1,3 @@
+Week 7 will have me finish up documentation on setting up each of the systems we'll need to manage. This documentation will cover the first steps to get Webmin up and running. So the documentation will discuss how to set up Webmin itself, monitor what it does, and undo changes made through Webmin. The chapter also covers the process of installing other software on your system and selecting which software gets started at boot time.
+
+Week 8 Plan: Documenting User Management. I will complete documentation covering adding and editing system users or groups. I'll also demonstrate how Webmin can export a list of all users from one server and import their accounts into another system.
