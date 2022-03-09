@@ -9,4 +9,4 @@ The first step is to check the IP address of your server. One way to do it is to
 
 ### Tip
 If your browser reports that it could not establish a connection to the server, then apparmor (Ubuntu), SELinux (CentOS), or some other firewall on the server, which is blocking incoming connections. On FreeBSD, the default firewall is called iptables and you can direct it to allow all incoming TCP traffic on the port 10000 by issuing the following command:
-```$ sudo iptables -I INPUT -p top --dport 10000 -j ACCEPT```
+```$ iptables -I INPUT -p top --dport 10000 -j ACCEPT```
