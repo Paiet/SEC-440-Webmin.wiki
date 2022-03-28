@@ -1,9 +1,8 @@
-## Install the Operating System on FIREWALL 
+## Install the Operating System
 
 ### The first step for this lab is to install PFSense on the machine we'll use as our firewall. 
 
-## Installing PFSense on ​FIREWALL 
-
+## Installing PFSense
 1. Start the installation of pfSense 2.6 using an installation disk or the .iso file 
 2. On the welcome screen, choose `Boot Multi User` [Enter] Or allow the timer to expire. 
 3. Copyright and Distribution Notice: Accept [Enter] 
@@ -33,7 +32,7 @@ For a LAN, press <ENTER> for none: <ENTER> 
 
 The IP address for the LAN interface is now the URL for the web management portal (webconfigurator). 
 
-### Switch to a Windows or Linux client and configure the OS with an IP and mask on the same network. For example: 
+## Switch to a Windows or Linux client and configure the OS with an IP and mask on the same network. For example: 
   - IP Address: `192.168.150.100` 
   - Mask: `255.255.255.0`
   - Default Gateway: `192.168.150.130`
