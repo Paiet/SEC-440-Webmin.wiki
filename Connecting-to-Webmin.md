@@ -8,5 +8,5 @@ The first step is to check the IP address of your server. One way to do it is to
 1. Open your web browser and type in the following address, but substitute the words webmin.host with your server's IP address or domain name: https://webmin.host:10000.
 
 ### Tip
-If your browser reports that it could not establish a connection to the server, then AppArmor (Ubuntu), SELinux (CentOS), or some other firewall on the server, which is blocking incoming connections. On FreeBSD, the default firewall is called iptables, and you can direct it to allow all incoming TCP traffic on the port 10000 by issuing the following command:
+Suppose your browser reports that it could not establish a connection to the server. In that case, AppArmor (Ubuntu), SELinux (CentOS), or some other firewall on the server might be blocking incoming connections. On FreeBSD, the default firewall is called iptables, and you can direct it to allow all incoming TCP traffic on port 10000 by issuing the following command:
 ```$ iptables -I INPUT -p top --dport 10000 -j ACCEPT```
