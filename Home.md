@@ -10,3 +10,4 @@ Welcome to the SEC-440-Webmin wiki!
  - [Part 4: Connecting to Webmin](https://github.com/Paiet/SEC-440-Webmin/wiki/Connecting-to-Webmin)
  - [Part 5: Arch DHCP](https://github.com/Paiet/SEC-440-Webmin/wiki/Arch-DHCP)
  - [Part 6: Creating a Windows Accessible Samba Share Using Webmin](https://github.com/Paiet/SEC-440-Webmin/wiki/Creating-a-Windows-Accessible-Samba-Share-Using-Webmin)
+ - [Part 7: Setting up an Apache Webserver](https://github.com/Paiet/SEC-440-Webmin/wiki/Part-7:-Setting-up-an-Apache-Webserver)
