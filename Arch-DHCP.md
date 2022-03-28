@@ -1,4 +1,4 @@
-# First, Network DHCP01 (Arch box)
+## First, Network DHCP01 (Arch box)
 * After logging in using your named user's creds. 
 * Elevate to root using: sudo `-i` and type your password
 * As root cd to /etc/systemd/network/`
@@ -13,7 +13,7 @@
   * `sudo hostname arch-dhcp`
 * Update the packages
   * `sudo pacman -Syyu`
-# Preparing for SSH Capabilities
+## Preparing for SSH Capabilities
 * Install putty on wks01
 * Install, Enable, and then run sshd
   * `sudo pacman -Syuu sshd`
@@ -22,7 +22,7 @@
 * Open firewall ports for sshd if necessary 
   * ``
 
-# Troubleshooting if you Wish to Install Ansible
+## Troubleshooting if you Wish to Install Ansible
 * msg: failed to connect to the host via ssh: ssh: connect to host port 22: Connection timed out
   * Fix: Add the group variables to your inventory.txt
 * module_stderr: Exception calling Create with 1 argument . . .
