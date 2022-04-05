@@ -1,1 +1,5 @@
-Things to Accomplish Before Next CLass:
+## How are you feeling about your project up to this point?
+I feel a bit happier now that I could get Suricata working on Arch, FreeBSD+pfsense, UbuntuServer v20.04, and v21.10. I know some of our team have eventually set up Squid cache+proxy, Suricata, and tutorials for each. However, it took a lot of deprecating of certain versions of Squid on a few of our OS to get them to work. We need to work on each other's documentation still.
+
+## What challenges have you faced that you overcame?
+We faced the main challenge of figuring out each Linux distro's quirks for both packages (like Samba and BIND) and how webmin operates with these packages. These learning opportunities included using different package managers such as pkg, Pacman, and AUR. These are things that none of us have ever touched before. There aren't a lot of solid tutorials and guides online to rely on, so we pretty much had to do this one for ourselves.
