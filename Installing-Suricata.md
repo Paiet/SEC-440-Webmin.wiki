@@ -1,7 +1,7 @@
 This tutorial will install Suricata IDS and ElasticStack on both an Arch and Ubuntu server. The various components of the stack are:
 
 -   Elasticsearch to store, index, correlate, and search the security events from the server.
--   Kibana to display the logs stored in Elasticsearch.
+-   Kibana to display the logs stored in Elasticsearch (we'll be doing some weird things to get this to work/be managed within Webmin).
 -   Filebeat to parse Suricata's `eve.json` log file and send each event to Elasticsearch for processing.
 -   Suricata to scan the network traffic for suspicious events and drop the invalid packets.
 
