@@ -1,1 +1,1 @@
-Things to Accomplish Before nNext CLass:
+Things to Accomplish Before Next CLass:
