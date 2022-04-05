@@ -15,4 +15,3 @@ This project is focused on creating robust documentation on server management wi
 
 ## What will it take to go public
 We will need to figure out a few more security modules that the professor has assigned us before we are done with our Webmin testing. We will also need to add this into our documentation and move our guides to a more sleek/professional-looking page to make our project appear official. So we want to figure out a few more things within Webmin and improve our guides before we can go fully public. A very reasonable goal before the end of the semester.
-
