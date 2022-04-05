@@ -1,6 +1,6 @@
 
 
-## Recommend Install
+## Recommended Installs
 ```
 sudo pacman -Syyu build-essential libpcap-dev   \
                 libnet1-dev libyaml-0-2 libyaml-dev pkg-config zlib1g zlib1g-dev \
