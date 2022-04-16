@@ -2,16 +2,16 @@ Summary
 
 -----------
 
-This week was focused on implementing and documenting the rest of the security modules assigned to us with the help of my team members. The previous week, I focused on DNS RPZ and moved my documentation to Gitbook. Since we all focused on different services last week and wrote documentation on said services, we have now shared our documentation. We are focused on getting all of the security modules installed on all of our systems and finishing up documentation on all of them. So far, in this Gitbook, there is a completed Squid Proxy Server Documentation, partial CIS Benchmarks documentation, and DNS RPZ documentation.
+This week, my team and I have been implementing the rest of the security modules assigned. The previous week, we focused on DNS RPZ and wrote documentation for it in Gitbook. We are now sharing our documentation so each person can work on different services. So far, in this Gitbook (our wiki), there is a completed Squid Proxy Server Documentation, CIS Benchmarks Documentation, and DNS RPZ Documentation.
 
 Details
 
 -----------
 
-I have all of the CIS Benchmarks figured out, and it is just a matter of getting the screenshots and getting all of the documentation into my Gitbook. Before the following project update, I have to set up ModSecurity and Suricata using my team members' documentation. Once I have those two figured out for Ubuntu and Arch, I will have all new modules figured out and excellent Webmin documentation. I will then have to talk to the professor to decide the final steps going into the last few weeks of the semester.
+I've figured out all of the CIS benchmarks, and now I need to get screenshots of it into my Gitbook. Before the following project update, I have to set up ModSecurity and Suricata using my team members' documentation for Ubuntu and Arch. Once I've done that, all new modules will be documented in Webmin with excellent instructions on how to use them! Then there are still some decisions left about what needs to be done before finals week starts...
 
 Thoughts
 
 ------------
 
-I think that this upcoming week shouldn't be difficult since my team members solved how to do the other modules (hopefully, their documentation is robust), so I shouldn't have too much trouble setting the rest of that up. I'm excited to finish the modules' security, update my documentation, and see what's next in our Webmin journey.
+I think this upcoming week shouldn't be difficult because my team members studied how to do the other modules, so I shouldn't have much trouble setting up our Webmin journey.
