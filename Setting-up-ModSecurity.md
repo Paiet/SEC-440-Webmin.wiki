@@ -3,7 +3,7 @@ Learn To Set Up ModSecurity with Apache on Debian/Ubuntu
 
 In this guide we will see how to enable ModSecurity with Apache on Debian/Ubuntu. ModSecurity is a web application security scanner. It scans for vulnerabilities in web applications. It is flexible, scalable, and highly configurable. It can be incorporated into an Apache web server as a mod_security scanner. This article assumes that you have a basic understanding of the Linux operating system, especially if you are installing or using a new distribution.
 
-If you are new to Linux, check this tutorial first. Where to Install Debian/Ubuntu Variants For this guide, we will be using the Ubuntu 16.04 LTS (Xenial Xerus) operating system. If you are new to Linux, check this tutorial first. Where to Install Debian/Ubuntu Variants For this guide, we will be using the Ubuntu 16.04 LTS (Xenial Xerus) operating system. Many Linux distributions are available for download. However, we will focus on the two most popular ones - Ubuntu and Debian. These two variants are very similar in features, functions, and user interfaces.
+If you are new to Linux, check this tutorial first. Where to Install Debian/Ubuntu Variants For this guide, we will be using the Ubuntu 20.04 LTS operating system. If you are new to Linux, check out some of my other tutorials first. Many Linux distributions are available for download. However, we will focus on the two most popular ones - Ubuntu and Debian. These two variants are very similar in features, functions, and user interfaces.
 
 Ubuntu is available in both 32-bit and 64-bit variants. Debian is available in 32-bit, 64-bit, and i386 (Intel) variants. If you plan to use a virtual machine (VM), choosing a 64-bit operating system is wise. See: The Best Linux VMs For Beginners.
 
