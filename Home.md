@@ -11,3 +11,8 @@ Welcome to the SEC-440-Webmin wiki!
  - [Part 5: Arch DHCP](https://github.com/Paiet/SEC-440-Webmin/wiki/Arch-DHCP)
  - [Part 6: Creating a Windows Accessible Samba Share Using Webmin](https://github.com/Paiet/SEC-440-Webmin/wiki/Creating-a-Windows-Accessible-Samba-Share-Using-Webmin)
  - [Part 7: Setting up an Apache Webserver](https://github.com/Paiet/SEC-440-Webmin/wiki/Part-7:-Setting-up-an-Apache-Webserver)
+ - [Part 8: Install the Ubuntu Security Guide](https://github.com/Paiet/SEC-440-Webmin/wiki/Install-the-Ubuntu-Security-Guide)
+ - [Part 9: Setting Up BIND RPZ](https://github.com/Paiet/SEC-440-Webmin/wiki/Setting-up-BIND-RPZ)
+ - [Part 10: How to Set Up ModSecurity with Apache on Debian/Ubuntu](https://github.com/Paiet/SEC-440-Webmin/wiki/Setting-up-ModSecurity)
+ - [Part 11: Guide on How to Setup an SSL Proxy Using Squid on Ubuntu](https://github.com/Paiet/SEC-440-Webmin/wiki/Guide-on-How-to-Setup-an-SSL-Proxy-Using-Squid-on-Ubuntu)
+  - [Part 11.2: More Squid!](https://github.com/Paiet/SEC-440-Webmin/wiki/Squid)
