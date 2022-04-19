@@ -1,14 +1,14 @@
 8-Steps to Install the Ubuntu Security Guide
 ============================================
 
-The Ubuntu Security Guide is an in-depth guide to getting security right on Ubuntu. It includes practical tutorials on securing your system, covering everything from using standard security tools to securing your system to how to stay secure on public Wi-Fi networks. The guide is divided into eight steps, covering different aspects of securing your system. Each step is accessible from the security tab in the left sidebar of the desktop. Each step contains detailed information about the topic and a set of step-by-step guides on how to secure your system. With this guide, you'll have all the knowledge you need to keep your Ubuntu system secure.
+The Ubuntu Security Guide is an in-depth guide to getting security right on Ubuntu. It includes practical tutorials on securing your system, covering everything from using standard security tools to securing your system to how to stay secure on public Wi-Fi networks. The guide is divided into eight steps, covering different aspects of securing your system. Each step contains detailed information about the topic and a set of step-by-step guides on how to secure your system. With this guide, you'll have all the knowledge to keep your Ubuntu system secure.
 
 --
 
 Part 1: Ubuntu's Security Philosophy
 ---------------------------------------
 
-Ubuntu's security philosophy focuses on the user and takes care of their system as if it were our own. This chapter will learn about what Ubuntu is, how security features work in Ubuntu, and why Ubuntu takes security so seriously. You'll also learn about the different components that make up your Ubuntu system, and how they interact. Finally, you'll learn to take care of your system by automating some of the most common tasks users do every day.
+Ubuntu's security philosophy focuses on the user and takes care of their system as if it were our own. This chapter will learn about Ubuntu, how security features work in Ubuntu, and why Ubuntu takes security so seriously. You'll also learn about the different components that make up your Ubuntu system, and how they interact. Finally, you'll learn to take care of your system by automating some of the most common tasks users do every day.
 
 --
 
