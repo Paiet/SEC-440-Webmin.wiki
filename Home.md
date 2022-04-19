@@ -15,4 +15,4 @@ Welcome to the SEC-440-Webmin wiki!
  - [Part 9: Setting Up BIND RPZ](https://github.com/Paiet/SEC-440-Webmin/wiki/Setting-up-BIND-RPZ)
  - [Part 10: How to Set Up ModSecurity with Apache on Debian/Ubuntu](https://github.com/Paiet/SEC-440-Webmin/wiki/Setting-up-ModSecurity)
  - [Part 11: Guide on How to Setup an SSL Proxy Using Squid on Ubuntu](https://github.com/Paiet/SEC-440-Webmin/wiki/Guide-on-How-to-Setup-an-SSL-Proxy-Using-Squid-on-Ubuntu)
-  - [Part 11.2: More Squid!](https://github.com/Paiet/SEC-440-Webmin/wiki/Squid)
+   - [Part 11.2: More Squid!](https://github.com/Paiet/SEC-440-Webmin/wiki/Squid)
