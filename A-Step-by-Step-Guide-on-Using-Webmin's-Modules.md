@@ -28,7 +28,7 @@ How to manage users using Webmin Modules?
 
 ---------------------------------------------
 
-First, open Webmin by typing in the following in a browser: https://
+First, open Webmin by typing in the following in a browser: https://your_ip_address_goes_here:10000
 
 How to manage hostnames using Webmin Modules?
 
