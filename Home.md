@@ -2,6 +2,7 @@ Welcome to the SEC-440-Webmin wiki!
 ## Intros:
  - [Intro to Webmin](https://github.com/Paiet/SEC-440-Webmin/wiki/Intro-to-Webmin)
  - [What You'll Need for Webmin](https://github.com/Paiet/SEC-440-Webmin/wiki/What-You'll-Need-for-Webmin) 
+ - [A Step-by-Step Guide on Using Webmin's Modules](https://github.com/Paiet/SEC-440-Webmin/wiki/A-Step-by-Step-Guide-on-Using-Webmin's-Modules)
  - [Hostnames and IP Addresses](https://github.com/Paiet/SEC-440-Webmin/wiki/IPs)
 ## Build Instructions (Including Steps in Order):
  - [Part 1: Installing pfSense](https://github.com/Paiet/SEC-440-Webmin/wiki/Part-1:-Installing-pfSense)
