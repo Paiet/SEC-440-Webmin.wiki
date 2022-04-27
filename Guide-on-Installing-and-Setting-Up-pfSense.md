@@ -1,6 +1,3 @@
-How to Install and Set up pfSense: The Definitive Step-by-Step Guide
-========================================================================
-
 Looking to take your networking knowledge to the next level? Or maybe you're already a networking master but looking to get your hands on a more advanced platform? Or maybe you're just looking for a great way to secure your home network? The best way to find out is to check if your home network can support that new software you're thinking about installing. That being said, this guide will focus on pfSense, a free software that's both powerful and very easy to set up. In this pfSense guide, you'll learn how to install and set up pfSense on various types of computers, including a virtual machine, a KVM switch, and a regular computer. Once you've read through the whole article, you'll have everything you need to get started with the world's most secure and flexible firewall solution. Let's get started with the guide.
 
 What is pfSense?
