@@ -1,6 +1,6 @@
 Let's say, you have a production web application with a load of users. Your application is only accessible to those users who are logged in. You want to make sure that the requests from only authenticated users are routed to your application.
 
-To achieve this behavior, you can use named virtual routing or Response Policy Zones. BIND9 Resolver is capable of responding to a request based on a set of named zones that are mapped to a specific policy of the response.
+You can use named virtual routing or Response Policy Zones to achieve this behavior. BIND9 Resolver can respond to a request based on a set of named zones that are mapped to a specific policy of the response.
 
 RPZ is a feature that allows you to define policies for mapping a zone to a set of IP addresses and/or a set of name servers. BIND9 Resolver offers a response policy zone module that can be used to set up a zone in BIND resolver. In this blog, we will see how to set up a zone in BIND resolver and its uses.
 
@@ -17,7 +17,7 @@ After installing, you will need to configure the server.
 
 First, open the file /etc/bind/named.conf.options for editing: sudo vim /etc/bind/named.conf.options
 
-And add the following lines of code at the end of file:
+And add the following lines of code at the end of the file:
 
 include "/etc/bind/named.conf.rpz";
 
@@ -58,9 +58,9 @@ Using Response Policy Zone
 
 RPZ is a feature that allows you to define policies for mapping a zone to a set of IP addresses and/or a set of name servers. The policy is configured in the response-policy zone module.
 
-The RPZ configuration has two parts: the RPZ rules and the responses. The RPZ rules specify what decision should be executed against different requests, based on their IP address or name server. The RPZ responses provide specific actions for each rule.
+The RPZ configuration has two parts: the RPZ rules and the responses. The RPZ rules specify what decision should be executed against different requests based on their IP address or name server. The RPZ responses provide specific actions for each rule.
 
-In this blog post, we will see how to setup RPZ using BIND9 Resolver in Debian/Ubuntu operating systems.
+This post will show how to set up RPZ using BIND9 Resolver in Debian/Ubuntu operating systems.
 
 # Installing BIND 9 Resolver
 
@@ -75,13 +75,13 @@ To enable response policy zones, add a line below to your named configuration fi
 Conclusion
 ----------
 
-With Response Policy Zone (RPZ) you can manage the responses that are returned to your DNS queries. Setting up RPZ for your domain is easy with a few steps.
+With Response Policy Zone (RPZ), you can manage the responses that are returned to your DNS queries. Setting up RPZ for your domain is easy with a few steps.
 
 1\. Install the RPZ plugin for BIND Resolver
 
-2\. Add the zones for your domain
+2\. Add the zones for your domain.
 
-3\. Add the policy information
+3\. Add the policy information.
 
 4\. Update your BIND configuration
 
