@@ -90,19 +90,3 @@ With Response Policy Zone (RPZ) you can manage the responses that are returned t
 6\. Configure your DNS server
 
 7\. Review and modify RPZ settings
-
-Setting up RPZ for your domain is easy with a few steps:
-
-1\. Install the RPZ plugin for BIND Resolver
-
-2\. Add the zones for your domain
-
-3\. Add the policy information
-
-4\. Update your BIND configuration
-
-5\. Test the setup
-
-6\. Configure your DNS server
-
-7\. Review and modify RPZ settings
