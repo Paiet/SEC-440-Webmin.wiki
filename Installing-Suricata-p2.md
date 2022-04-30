@@ -75,7 +75,3 @@ Within this section, we need to modify the preprocessor rules. We will be adding
 Snort Configuration File - Detection Config
 
 Within this section add a new line that reads alert tcp $HOME_NET any -> $EXTERNAL_NET $HTTP_PORTS (msg:"IDS10122 Suspicious HTTP Request"; content:"GET / HTTP/1\.[01]\.[01]"; fast_pattern:only; pcre:"/GET (.+?) HTTP\/1\.[01]\.[01]/U"; reference:URL,doc.emergingthreats.net/2001699; classtype:web-application-attack; sid:2001699; rev:2;) This rule will send any suspicious HTTP requests to Suricata for further inspection. We are also going to define a new content rule that will be used in conjunction with the p0f rules we created earlier in this tutorial. Scroll down until you see the following section of the Snort configuration file:
-
-Snort Configuration File - Content Config
-
-Within this section, add a new line that reads alert tcp $HOME_NET any -> $EXTERNAL_NET $HTTP_PORTS (msg:"IDS10122 Suspicious HTTP Request"; content:"GET / HTTP/1\.[01]\.[01]"; fast_pattern:only; pcre:"/GET (.+?) HTTP\/1\.[01]\.[01]/U"; reference:URL,doc.emergingthreats.net/2001699; classtype:web-application-attack; sid:2001699; rev:2;) This rule will send any suspicious HTTP requests to Suricata for further inspection. Now that we have modified the Snort configuration file, let's save and close it out by pressing
