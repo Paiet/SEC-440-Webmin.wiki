@@ -1,4 +1,9 @@
 Welcome to the SEC-440-Webmin wiki!
+
+# Go here for group docs: https://app.gitbook.com/o/7Y0jnC0TxhdNIEqlZgVw/s/H6J43Xq9INn8z4muAbX1/
+
+
+
 ## Intros:
  - [Intro to Webmin](https://github.com/Paiet/SEC-440-Webmin/wiki/Intro-to-Webmin)
  - [What You'll Need for Webmin](https://github.com/Paiet/SEC-440-Webmin/wiki/What-You'll-Need-for-Webmin) 
