@@ -1,7 +1,7 @@
 How to Set Up ModSecurity with Apache on Debian/Ubuntu
 ======================================================
 
-ModSecurity is a web application firewall (WAF) for Apache HTTP Server. It is a rules engine that inspects requests and processes them accordingly before responding to the client. It can be used in conjunction with other WAF solutions like the HTTP Header WAF, or as a stand-alone solution. This Guide will see how to set up ModSecurity with Apache on Debian/Ubuntu. To know more about Apache, check out this Guide. The steps mentioned in this article are general. Therefore, make sure you have the latest version of Apache and its related packages on your system before proceeding.
+ModSecurity is a web application firewall (WAF) for Apache HTTP Server. It is a rules engine that inspects requests and processes them accordingly before responding to the client. It can be used with other WAF solutions like the HTTP Header WAF, or as a stand-alone solution. This Guide will see how to set up ModSecurity with Apache on Debian/Ubuntu. To know more about Apache, check out our other guide here. The steps mentioned in this guide are general. Therefore, ensure you have the latest version of Apache and its related packages on your system before proceeding.
 
 If you'll be performing this procedure on a Debian/Ubuntu system, run through the following checklist:
 
@@ -48,14 +48,6 @@ mkdir /etc/modsecurity sudo chown -R apache:apache /etc/modsecurity
 
 cd /etc; sudo openssl s_client -connect localhost:443 -showcerts
 
---
-
-Conclusion
-----------
-
-If you want to set up ModSecurity with Apache on Debian/Ubuntu, then this guide will give you a step-by-step procedure to do so. With ModSecurity, we can ensure that your web server is protected from malicious users. If you find any difficulties in setting up ModSecurity with Apache on Debian/Ubuntu, then contact our support team for further assistance. We're available 24x7 to help you.
-
---
 
 Test the Setup
 --------------
